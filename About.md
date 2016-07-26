@@ -1,0 +1,1 @@
+**Mongo Sites API** (MSA) is an open source project written on nodejs and created to provide simplicity and speed of working with MongoDB. The main idea of MSA is to allow people to quickly create their prototypes and services without thinking about server side and communication between it and MongoDB. The interface is very similar to MongoDB native interface.
