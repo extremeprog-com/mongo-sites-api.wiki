@@ -200,7 +200,7 @@ mongoSitesApi
 
 **mongoSitesApi.graph_search(query, projection, options)**
 ***
-This function is useful if you want to find a destination object by source object or vice versa. **query** param is an object which is used to select particular link object and source object to find destination one. **projection** and **options** params are similar to which are used in **find** function. Returns Promise object.
+This function is useful if you want to find a destination object by source object or vice versa. **query** param is an object which is used to select particular link object and source object to find destination one. **projection** and **options** params are similar to which are used in **find** method. Returns Promise object.
 
 ```javascript
 mongoSitesApi
