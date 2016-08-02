@@ -1,0 +1,1 @@
+At this time we support Angular framework. There is a directive **$mgoInterface** which you can use to simplify the work with MSA in the Angular context. Also it is very useful in the templates. See examples below.
