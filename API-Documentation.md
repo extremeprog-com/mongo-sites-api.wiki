@@ -87,4 +87,20 @@ mongoSitesApi.mgoInterface
 
 ## Auth Requests
 
+**mongoSitesApi.auth**
+***
+**mongoSitesApi.auth_register**
+***
+**mongoSitesApi.auth_users**
+***
+**mongoSitesApi.auth_check**
+***
+**mongoSitesApi.auth_logout**
+***
+**mongoSitesApi.auth_update**
+***
+**mongoSitesApi.auth_delete**
+***
+
+
 ## Complex Requests
