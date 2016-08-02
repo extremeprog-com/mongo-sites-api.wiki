@@ -55,7 +55,7 @@ mongoSitesApi.mgoInterface
 
 **mongoSitesApi.mgoInterface.update(query, update, params)**
 ***
-Updates a document or a set of documents in the collection defined by **query** param. **update** param defines the modifications to apply. **params** is an optional object with additional parameters for update (upsert, multi, writeConcern).
+Updates a document or a set of documents in the collection defined by **query** param. **update** param defines the modifications to apply. **params** is an optional object with additional parameters for update (upsert, multi, writeConcern). Returns Promise object.
 
 ```javascript
 mongoSitesApi.mgoInterface
@@ -71,10 +71,19 @@ mongoSitesApi.mgoInterface
 
 **mongoSitesApi.mgoInterface.mapReduce()**
 ***
+Performs map-reduce aggregation operations over a collection. Returns Promise object.
 
-**mongoSitesApi.mgoInterface.remove()**
+**mongoSitesApi.mgoInterface.remove(query, params)**
 ***
+Remove a document or a set of documents defined by **query** in the collection. **params** is an object with the fields: (justOne, writeConcern). Returns Promise object.
 
+```javascript
+mongoSitesApi.mgoInterface
+    .remove({ "_id": "98234jfsdf7864hf9sdss"})
+    .then(function(res) {
+        // your code here
+    })
+```
 
 ## Auth Requests
 
