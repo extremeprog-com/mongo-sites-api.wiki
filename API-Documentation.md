@@ -12,7 +12,7 @@ mongoSitesApi.mgoInterface
     })
 ```
 
-**mongoSitesApi.mgoInterface.findOne()**
+**mongoSitesApi.mgoInterface.findOne(query, projection)**
 ***
 Finds and returns the first document in the collection according to **query**, that specifies the selection filter. **projection** specifies the fields of selected data to return. Returns Promise object.
 
