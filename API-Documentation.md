@@ -24,8 +24,22 @@ mongoSitesApi.mgoInterface
     })
 ```
 
-**mongoSitesApi.mgoInterface.aggregate()**
+**mongoSitesApi.mgoInterface.aggregate([stage1, stage2, stage3, ...])**
 ***
+Performs Mongo stage-based aggregation operations. Method accepts an array of stages for aggregation. Returns Promise object.
+
+```javascript
+mongoSitesApi.mgoInterface
+    .aggregate([
+        { "$match": { "_type": "Car", "country": "Germany" } },
+        { "$group": { "year": "2014" } },
+        { "$project": { "_id": "$model", "year": "$year" } }
+        { "$limit": 15 }
+    ])
+    .then(function(res) {
+        // your code here
+    })
+```
 
 **mongoSitesApi.mgoInterface.insert()**
 ***
