@@ -172,4 +172,25 @@ mongoSitesApi
 ```
 
 
-## Complex Requests
+## Misc Requests
+
+**mongoSitesApi.save()**
+***
+**mongoSitesApi.graph_add()**
+***
+**mongoSitesApi.graph_search()**
+***
+**mongoSitesApi.graph_update()**
+***
+**mongoSitesApi.snapshots()**
+***
+**mongoSitesApi.snapshots_one()**
+***
+**mongoSitesApi.snapshots_revert()**
+***
+**mongoSitesApi.graph_remove()**
+***
+**mongoSitesApi.listObjectTypes()**
+***
+**mongoSitesApi.listDataTypes()**
+***
