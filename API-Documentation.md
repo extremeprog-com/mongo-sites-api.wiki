@@ -174,12 +174,54 @@ mongoSitesApi
 
 ## Misc Requests
 
-**mongoSitesApi.save()**
+**mongoSitesApi.save(object)**
 ***
-**mongoSitesApi.graph_add()**
+Inserts a new document or updates the existing one in the collection. Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .save({"_type": "Country", name: "Australia", language: "English"})
+    .then(function(res) {
+        // your code here
+    })
+```
+
+**mongoSitesApi.graph_add(source_id, destination_id, role)**
 ***
-**mongoSitesApi.graph_search()**
+Adds an object that links two different objects. This object has a type "link" by default. **source** parameter is an id of an object itself, **destination_id** is an id of a subject. **role** is a string parameter that defines the role of the relationship between object and subject. Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .graph_add("c3e4a8c585ce4e1eec00fe53ebb79490", "099f343526d0b3a426ffec55cdca64d3", "Consumtion_has_Building")
+    .then(function(res) {
+        // your code here
+    })
+```
+
+**mongoSitesApi.graph_search(query, projection, options)**
 ***
+This function is useful if you want to find a destination object by source object or vice versa. **query** param is an object which is used to select particular link object and source object to find destination one. **projection** and **options** params are similar to which are used in **find** function. Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .graph_search({ role: "Consumtion_has_Building", source: { "value": { "$gte": 145345982 } } })
+    .then(function(res) {
+        // your code here
+    })
+```
+
+**mongoSitesApi.graph_remove(id || object)**
+***
+Removes the link object between two objects. Accepts an object itself or its id. Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .graph_remove("c3e4a8c585ce4e1eec00fe53ebb79490")
+    .then(function(res) {
+        // your code here
+    })
+```
+
 **mongoSitesApi.graph_update()**
 ***
 **mongoSitesApi.snapshots()**
@@ -187,8 +229,6 @@ mongoSitesApi
 **mongoSitesApi.snapshots_one()**
 ***
 **mongoSitesApi.snapshots_revert()**
-***
-**mongoSitesApi.graph_remove()**
 ***
 **mongoSitesApi.listObjectTypes()**
 ***
