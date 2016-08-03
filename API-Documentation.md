@@ -1,3 +1,5 @@
+Before investigating MSA API we recommend to read about MSA Data Types and How MSA stores your objects in the collections.
+
 ## General Requests
 
 **mongoSitesApi.mgoInterface.find(query, projection)**
