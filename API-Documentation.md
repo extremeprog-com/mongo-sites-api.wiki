@@ -69,9 +69,21 @@ mongoSitesApi.mgoInterface
     })
 ```
 
-**mongoSitesApi.mgoInterface.mapReduce()**
+**mongoSitesApi.mgoInterface.mapReduce(map, reduce, params)**
 ***
-Performs map-reduce aggregation operations over a collection. Returns Promise object.
+Performs map-reduce aggregation operations over a collection. For more details about map-reduce check mongo official documentation <https://docs.mongodb.com/manual/reference/method/db.collection.mapReduce/>. Returns Promise object.
+
+```javascript
+mongoSitesApi.mgoInterface
+    .mapReduce(
+        function() { if(this.consumption > 10000) emit(this._id, this.consupmtion); },
+        function(k, v) { return Array.sum(v); },
+        { out: "consumption_calculations" }
+    )
+    .then(function(res) {
+        // your code here
+    })
+```
 
 **mongoSitesApi.mgoInterface.remove(query, params)**
 ***
@@ -176,7 +188,7 @@ mongoSitesApi
 
 **mongoSitesApi.save(object)**
 ***
-Inserts a new document or updates the existing one in the collection. Returns Promise object.
+Inserts a new document or updates the existing one in the collection and creates the snapshot of this document. Returns Promise object.
 
 ```javascript
 mongoSitesApi
@@ -224,12 +236,42 @@ mongoSitesApi
 
 **mongoSitesApi.graph_update()**
 ***
-**mongoSitesApi.snapshots()**
+**mongoSitesApi.snapshots(query, projection)**
 ***
-**mongoSitesApi.snapshots_one()**
+Selects the snapshots defined by **query** in the collection. **projection** param is similar to one in find method. Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .snapshots({})
+    .then(function(res) {
+        // your code here
+    })
+```
+
+**mongoSitesApi.snapshots_one(query, projection)**
 ***
-**mongoSitesApi.snapshots_revert()**
+Selects one snapshot defined by **query** in the collection. **projection** param is similar to one in find method. Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .snapshots_one({})
+    .then(function(res) {
+        // your code here
+    })
+```
+
+**mongoSitesApi.snapshots_revert(snapshot_id)**
 ***
+Reverts a snapshot of the object to the previous one. Accepts **snapshot_id** - an id of the target snapshot. Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .snapshots_revert("c3e4a8c585ce4e1eec00fe53ebb79490")
+    .then(function(res) {
+        // your code here
+    })
+```
+
 **mongoSitesApi.listObjectTypes()**
 ***
 **mongoSitesApi.listDataTypes()**
