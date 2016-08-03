@@ -71,12 +71,12 @@ mongoSitesApi.mgoInterface
 
 **mongoSitesApi.mgoInterface.mapReduce(map, reduce, params)**
 ***
-Performs map-reduce aggregation operations over a collection. For more details about map-reduce check mongo official documentation <https://docs.mongodb.com/manual/reference/method/db.collection.mapReduce/>. Returns Promise object.
+Performs map-reduce aggregation operations over a collection. Accepts **map** and **reduce** functions and an object with additional params. For more details about map-reduce check mongo official documentation <https://docs.mongodb.com/manual/reference/method/db.collection.mapReduce/>. Returns Promise object.
 
 ```javascript
 mongoSitesApi.mgoInterface
     .mapReduce(
-        function() { if(this.consumption > 10000) emit(this._id, this.consupmtion); },
+        function() { if(this.consumption > 10000) emit(this._id, this.consumption); },
         function(k, v) { return Array.sum(v); },
         { out: "consumption_calculations" }
     )
@@ -200,7 +200,7 @@ mongoSitesApi
 
 **mongoSitesApi.graph_add(source_id, destination_id, role)**
 ***
-Adds an object that links two different objects. This object has a type "link" by default. **source** parameter is an id of an object itself, **destination_id** is an id of a subject. **role** is a string parameter that defines the role of the relationship between object and subject. Returns Promise object.
+Adds an object that links two different objects and creates the snapshot of it. This object has a type "link" by default. **source** parameter is an id of an object itself, **destination_id** is an id of a subject. **role** is a string parameter that defines the role of the relationship between object and subject. Returns Promise object.
 
 ```javascript
 mongoSitesApi
@@ -234,8 +234,18 @@ mongoSitesApi
     })
 ```
 
-**mongoSitesApi.graph_update()**
+**mongoSitesApi.graph_update(link_object)**
 ***
+Updates link object and creates the snapshot of it. Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .graph_update({"_type": "link", _id: "c3e4a8c585ce4e1eec00fe53ebb79490"})
+    .then(function(res) {
+        // your code here
+    })
+```
+
 **mongoSitesApi.snapshots(query, projection)**
 ***
 Selects the snapshots defined by **query** in the collection. **projection** param is similar to one in find method. Returns Promise object.
@@ -274,5 +284,12 @@ mongoSitesApi
 
 **mongoSitesApi.listObjectTypes()**
 ***
-**mongoSitesApi.listDataTypes()**
-***
+Gets all available objects types in the collection. Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .listObjectTypes()
+    .then(function(res) {
+        // your code here
+    })
+```
