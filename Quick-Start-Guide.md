@@ -11,6 +11,13 @@ $: git clone git@github.com:extremeprog-com/mongo-sites-api.git
 ```
 
 ## 3. Preparing Environment
+Install mongodb on your local machine (also you can use the mongo instance remotely).
+
+Run prepare_mongo.sh to prepare your mongodb. It will install all necessary dbs and collections to your mongodb.
+```bash
+$: ./prepare_mongo.sh
+```
+
 ## 4. Hello World
 ## 5. Running
 ## 6. More Information
