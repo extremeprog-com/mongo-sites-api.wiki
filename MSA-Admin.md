@@ -11,12 +11,12 @@ Plugin is just an object with the _type Plugin. With plugins you can customize t
 
 ### Plugin Object Fields
 
-*listTemplates* is an array that contains templates that describe the appearance of your data.
+**listTemplates** is an array that contains templates that describe the appearance of your data.
 
 ``` javascript
 
 {
-   "htmlTemplate": "<div></div>", // html code
+   "htmlTemplate": "<div></div>", // html code (also can contain styles)
    "title": "Form", // name of the current type of view
    "type": "Car" // type of the object
 }
