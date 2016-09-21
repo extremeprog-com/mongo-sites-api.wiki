@@ -18,6 +18,7 @@ $: npm test
 ```
 
 This command will run tests from the test folder.
+Take into account that you don't need to care about starting and stopping MSA server. It is handled by test runner script.
 
 ## Write tests
 ```npm test``` command shows you the tests that have not been implemented yet. That means that you can try to generate and write the test by yourself. Use Johnny Generator for generating test file under the test folder.
