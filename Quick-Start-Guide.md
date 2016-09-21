@@ -8,6 +8,7 @@ $: npm install mongo-sites-api
 Checking out github repo.
 ```bash
 $: git clone git@github.com:extremeprog-com/mongo-sites-api.git
+$: npm update
 ```
 
 
