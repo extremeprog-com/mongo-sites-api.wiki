@@ -1,5 +1,5 @@
 ## What we use?
-For testing purposes we use our Johnny - powerful testing platform that made our life much easier.
+For testing purposes we use our [Johnny](https://github.com/extremeprog-com/johnny) - powerful testing platform that makes our life much easier.
 
 ## Run tests
 For running tests you need to start mongodb server on your testing machine and prepare necessary collections. If you don't have already installed mongodb please refer [Installation Guide](https://github.com/extremeprog-com/mongo-sites-api/wiki/Quick-Start-Guide) for more details.
