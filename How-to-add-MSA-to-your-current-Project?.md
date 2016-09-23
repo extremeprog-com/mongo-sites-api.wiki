@@ -13,4 +13,4 @@ Run ```prepare_site``` script that will set up db collections for your site, def
 $: prepare_site finger --domain-name=finger.com --default-admin=my.email@gmail.com
 ```
 
-Register at the admin panel with default admin email. This is done in order to control the admin access to the site with the email you'd like. So the first user registered at the system will be an admin.
+Register at the admin panel with the default admin email, that you've specified earlier. This is done in order to control the admin access to the site. So the first user registered at the system will be an admin. And others - not.
