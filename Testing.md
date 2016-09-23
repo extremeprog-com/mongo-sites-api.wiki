@@ -6,15 +6,15 @@ For running tests you need to start mongodb server on your testing machine and p
 
 ### Start mongodb and prepare collections.
 ```bash
-$: npm run startdb
-$: prepare-site --site-name=test --free-register=true
+$ npm run startdb
+$ ./prepare-site --site-name=test --free-register=true
 ```
 
 ### Launch tests.
 You must have installed all packages from package.json file.
 
 ```bash
-$: npm test
+$ npm test
 ```
 
 This command will run tests from the test folder.
@@ -24,7 +24,7 @@ Take into account that you don't need to care about starting and stopping MSA se
 ```npm test``` command shows you the tests that have not been implemented yet. That means that you can try to generate and write the test by yourself. Use Johnny Generator for generating test file under the test folder.
 
 ```bash
-$: johnny generate api/msa.functional.delete_user.func-test.js
+$ johnny generate api/msa.functional.delete_user.func-test.js
 ```
 It will prepare the file so you can start filling out cases. Once you've done you can run tests and see if it's OK or not. One of the tests purposes is to make the project as stable as possible. So if you write the test and thereby find the bug, feel free to fix it in the main code.
 
