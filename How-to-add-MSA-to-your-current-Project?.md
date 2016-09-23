@@ -1,6 +1,6 @@
 ## Installation
 Install MSA on your server. To prepare your environment install Docker on your server.
-Take for now the following: your project name is Finger, so it will be the name os the _site_.
+Take for now the following: your project name is Finger.
 
 This command pulls the image extremeprog/mongo-sites-api and runs container with name msa on your server.
 ```bash
