@@ -24,4 +24,4 @@ Sign up at the admin panel with the default admin email, that you've specified e
 ```
 
 ## Further steps
-Now the MSA is running. And you can start adding objects and use other features of it. Refer to [API documentation](https://github.com/extremeprog-com/mongo-sites-api/wiki/API-Documentation).
+Now MSA is up and running. So you can start adding objects and use other features of it. Refer to [API documentation](https://github.com/extremeprog-com/mongo-sites-api/wiki/API-Documentation).
