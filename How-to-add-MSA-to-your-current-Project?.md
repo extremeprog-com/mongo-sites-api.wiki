@@ -8,7 +8,7 @@ $: docker run -d -it --restart=always --name=msa \
  -p 8080:80 extremeprog/mongo-sites-api
 ```
 
-Run prepare_site script that will set up db collections for your site.
+Run ```prepare_site``` script that will set up db collections for your site.
 ```bash
 $: prepare_site finger
 ```
