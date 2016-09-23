@@ -1,7 +1,7 @@
 ## Installation
 Take for now the following: your project name is Finger.
 
-### Prepare server side
+### Prepare server
 This command pulls the image extremeprog/mongo-sites-api and runs container with name msa on your server.
 ```bash
 $: docker run -d -it --restart=always --name=msa \
