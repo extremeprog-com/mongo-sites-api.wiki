@@ -1,2 +1,2 @@
 # Information
-  # About
+  ## About
