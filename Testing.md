@@ -7,7 +7,7 @@ For running tests you need to start mongodb server on your testing machine and p
 ### Start mongodb and prepare collections.
 ```bash
 $: npm run startdb
-$: ./prepare_mongo.sh
+$: prepare-site --site-name=test --free-register=true
 ```
 
 ### Launch tests.
