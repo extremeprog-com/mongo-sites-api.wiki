@@ -1,3 +1,6 @@
 * Information
 ** "About":https://github.com/extremeprog-com/mongo-sites-api/wiki/About
 ** "Frameworks Support":https://github.com/extremeprog-com/mongo-sites-api/wiki/Frameworks-Support
+* Documentation
+* FAQ
+** "How to add MSA to your current Project?":https://github.com/extremeprog-com/mongo-sites-api/wiki/How-to-add-MSA-to-your-current-Project%3F
