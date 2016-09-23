@@ -13,4 +13,3 @@
 
 **How to help**
 "For Contributors":https://github.com/extremeprog-com/mongo-sites-api/wiki/For-Contributors
-"Donations":https://github.com/extremeprog-com/mongo-sites-api/wiki/Donations
