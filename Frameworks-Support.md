@@ -2,8 +2,9 @@ At this time we support Angular framework. There is a directive **$mgoInterface*
 
 ### Add $msaInterface into your project page
 ```html
-<script src="http://hostname:8080/mongoSitesApi.angular.js"></script>
+<script src="http://hostname:8080/mongoSitesApi.angular.js?site=msa"></script>
 ```
+Note please that a site param is your site name, that you've used in the db.
 
 ### msaLoad directive
 You can use MSA requests right in the angular templates. See the example below
