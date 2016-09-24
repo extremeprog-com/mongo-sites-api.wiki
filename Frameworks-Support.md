@@ -4,6 +4,10 @@ At this time we support Angular framework. There is a directive **$mgoInterface*
 ```html
 <script src="http://hostname:8080/mongoSitesApi.angular.js?site=msa"></script>
 ```
+
+```javascript
+var yourProject = angular.module('yourProject', ['mongoSitesApi']);
+```
 Note please that a site param is your site name, that you've used in the db.
 
 ### msaLoad directive
