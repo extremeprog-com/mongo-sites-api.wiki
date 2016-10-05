@@ -1,0 +1,1 @@
+MSA has it's own auth module that can be used for managing users.
