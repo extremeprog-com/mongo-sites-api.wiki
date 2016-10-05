@@ -14,6 +14,8 @@ mongoSitesApi
     })
 ```
 
+**[NOTE]:** If you don't want some fields to be saved in the snapshot you can put them into `_persist` key. It won't be added to snapshot mask.
+
 **mongoSitesApi.snapshots(query, projection)**
 ***
 Selects the snapshots defined by **query** in the collection. **projection** param is similar to one in find method. Returns Promise object.
