@@ -2,6 +2,11 @@
 "About":https://github.com/extremeprog-com/mongo-sites-api/wiki/About
 "Frameworks Support":https://github.com/extremeprog-com/mongo-sites-api/wiki/Frameworks-Support
 
+**Components**
+"Auth":https://github.com/extremeprog-com/mongo-sites-api/wiki/Auth
+"Snapshots":https://github.com/extremeprog-com/mongo-sites-api/wiki/Snapshots
+"Plugins":https://github.com/extremeprog-com/mongo-sites-api/wiki/Plugins
+
 **Documentation**
 "API Documentation":https://github.com/extremeprog-com/mongo-sites-api/wiki/API-Documentation
 "Data Types":https://github.com/extremeprog-com/mongo-sites-api/wiki/Data-Types
