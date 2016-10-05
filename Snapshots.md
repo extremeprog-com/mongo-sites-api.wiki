@@ -10,7 +10,7 @@ Selects the snapshots defined by **query** in the collection. **projection** par
 
 ```javascript
 mongoSitesApi
-    .snapshots({})
+    .snapshots([{}])
     .then(function(res) {
         // your code here
     })
@@ -22,7 +22,7 @@ Selects one snapshot defined by **query** in the collection. **projection** para
 
 ```javascript
 mongoSitesApi
-    .snapshots_one({})
+    .snapshots_one([{}])
     .then(function(res) {
         // your code here
     })
