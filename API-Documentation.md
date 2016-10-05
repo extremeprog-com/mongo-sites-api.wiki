@@ -188,18 +188,6 @@ mongoSitesApi
 
 ## Misc Requests
 
-**mongoSitesApi.save(object)**
-***
-Inserts a new document or updates the existing one in the collection and creates the snapshot of this document. Returns Promise object.
-
-```javascript
-mongoSitesApi
-    .save({"_type": "Country", name: "Australia", language: "English"})
-    .then(function(res) {
-        // your code here
-    })
-```
-
 **mongoSitesApi.graph_add(source_id, destination_id, role)**
 ***
 Adds an object that links two different objects and creates the snapshot of it. This object has a type "link" by default. **source** parameter is an id of an object itself, **destination_id** is an id of a subject. **role** is a string parameter that defines the role of the relationship between object and subject. Returns Promise object.
