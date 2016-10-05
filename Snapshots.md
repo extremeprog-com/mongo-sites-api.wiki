@@ -2,7 +2,7 @@ Mongo Interface provides only general native mongo functionality. We decided to 
 
 Snapshots are objects that stored in the `site-{site.id}-snapshots` collection. They are created once you save the object in the database using _save_ function.
 
-**mongoSitesApi.save(object)**
+**mongoSitesApi.save([object])**
 ***
 Inserts a new document or updates the existing one in the collection and creates the snapshot of this document. Returns Promise object.
 
