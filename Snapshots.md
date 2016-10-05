@@ -2,3 +2,40 @@ Mongo Interface provides only general native mongo functionality. We decided to 
 
 Snapshots are objects that stored in the `site-{site.id}-snapshots` collection. They are created once you save the object in the database using _save_ function.
 
+
+
+**mongoSitesApi.snapshots(query, projection)**
+***
+Selects the snapshots defined by **query** in the collection. **projection** param is similar to one in find method. Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .snapshots({})
+    .then(function(res) {
+        // your code here
+    })
+```
+
+**mongoSitesApi.snapshots_one(query, projection)**
+***
+Selects one snapshot defined by **query** in the collection. **projection** param is similar to one in find method. Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .snapshots_one({})
+    .then(function(res) {
+        // your code here
+    })
+```
+
+**mongoSitesApi.snapshots_revert(snapshot_id)**
+***
+Reverts a snapshot of the object to the previous one. Accepts **snapshot_id** - an id of the target snapshot. Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .snapshots_revert("c3e4a8c585ce4e1eec00fe53ebb79490")
+    .then(function(res) {
+        // your code here
+    })
+```
