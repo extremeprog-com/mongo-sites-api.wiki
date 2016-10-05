@@ -1,0 +1,1 @@
+Plugins are objects that used for configuration of the system. There are two types of plugins: default and custom.
