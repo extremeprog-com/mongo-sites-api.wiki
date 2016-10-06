@@ -1,7 +1,7 @@
-MSA has it's own auth module that can be used for managing users.
+MSA has it's own auth module that can be used for managing users. All users objects are stored in the site-{site_name}-users collection.
 
 
-## Auth Requests User Guide
+## Auth User Guide
 
 **mongoSitesApi.auth(login, password)**
 ***
