@@ -87,3 +87,29 @@ mongoSitesApi
     })
 ```
 
+
+### Reseting Password Process
+
+**mongoSitesApi.auth_request_reset_password(params)**
+***
+Performs request for reseting password. **params** is an object that contains User Id. Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .auth_request_reset_password({_id: User._id})
+    .then(function(res) {
+        // your code here
+    })
+```
+
+**mongoSitesApi.auth_reset_password(params, reset_token)**
+***
+Resets password of the user. params is an object that contains new password. reset_token is a token that gets from user email link (more information about link read below). Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .auth_reset_password({password: 'sjd84vbK&j'}, 'caerpq847bc9uerghjse4j3htaoi7ury')
+    .then(function(res) {
+        // your code here
+    })
+```
