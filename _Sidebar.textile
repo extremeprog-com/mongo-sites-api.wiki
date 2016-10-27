@@ -9,6 +9,7 @@
 
 **Documentation**
 "API Documentation":https://github.com/extremeprog-com/mongo-sites-api/wiki/API-Documentation
+"Administration":https://github.com/extremeprog-com/mongo-sites-api/wiki/Administration
 "Data Types":https://github.com/extremeprog-com/mongo-sites-api/wiki/Data-Types
 "Quick Start Guide":https://github.com/extremeprog-com/mongo-sites-api/wiki/Quick-Start-Guide
 "Testing":https://github.com/extremeprog-com/mongo-sites-api/wiki/Testing
