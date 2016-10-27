@@ -40,7 +40,7 @@ Options are:
 3. create/update site
 
 ```
-docker exec -it _msa-container-name_ bash -c '/prepare_site \
+docker exec -it msa-container-name bash -c '/prepare_site \
      --site-name=site-name-1 \
      --domain-name=site1.com \
      --domain-name=www.site1.com \
