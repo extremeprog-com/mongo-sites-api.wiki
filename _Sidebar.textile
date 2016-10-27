@@ -16,7 +16,7 @@
 
 **FAQ**
 "How to add MSA to your current Project?":https://github.com/extremeprog-com/mongo-sites-api/wiki/How-to-add-MSA-to-your-current-Project%3F
-"How to move MSA to other server?":https://github.com/extremeprog-com/mongo-sites-api/wiki/How-to-add-MSA-to-your-current-Project%3F
+"How to move MSA to other server?":https://github.com/extremeprog-com/mongo-sites-api/wiki/How-to-move-MSA-to-other-server%3F
 
 **How to help**
 "For Contributors":https://github.com/extremeprog-com/mongo-sites-api/wiki/For-Contributors
