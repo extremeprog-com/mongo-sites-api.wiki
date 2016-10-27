@@ -12,7 +12,7 @@ docker exec -it _msa-container-name_ bash -c '/prepare_site --show'
 
 example output:
 
-`
+```
 [
    {
       _id: 'site-name-1',
@@ -26,7 +26,7 @@ example output:
       names: [ 'site1.com', 'www.site2.com' ]
    }
 ]
-`
+```
 
 Options are:
 _id – site name
