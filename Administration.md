@@ -29,11 +29,12 @@ example output:
 ```
 
 Options are:
-_id – site name
-free_register – any user can register on that site
-names – domain names for that site
-hash_key – secret key for password hashing
-crypto_key – secret key for encrypting sessions
+
+* _id – site name
+* free_register – any user can register on that site
+* names – domain names for that site
+* hash_key – secret key for password hashing
+* crypto_key – secret key for encrypting sessions
 
 
 3. create/update site
