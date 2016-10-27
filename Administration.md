@@ -1,0 +1,41 @@
+## prepare_site
+
+For docker-based deployments:
+
+1. help:
+
+docker exec -it _msa-container-name_ bash -c '/prepare_site -h'
+
+2. show sites configuration
+
+docker exec -it _msa-container-name_ bash -c '/prepare_site --show'
+
+example output:
+
+`
+[
+   {
+      _id: 'site-name-1',
+      free_register: true,
+      names: [ 'site1.com', 'www.site1.com' ,'app.site1.com', 'admin.site1.com'],
+      hash_key: 'e89jrwr90w...',
+      crypto_key: '7qy3hw9i30...',
+   },
+   {
+      _id: 'site-name-2',
+      names: [ 'site1.com', 'www.site2.com' ]
+   }
+]
+`
+
+Options are:
+_id – site name
+free_register – any user can register on that site
+names – domain names for that site
+hash_key – secret key for password hashing
+crypto_key – secret key for encrypting sessions
+
+
+3. create/update site
+
+docker exec -it _msa-container-name_ bash -c '/prepare_site --site-name=site-name-1 --domain-name=site1.com --domain-name=www.site1.com --domain-name=app.site1.com --domain-name=admin.site1.com --free-register=true'
