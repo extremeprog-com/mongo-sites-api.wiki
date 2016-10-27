@@ -2,15 +2,15 @@
 
 For docker-based deployments:
 
-1. help:
+**help**
 
-docker exec -it _msa-container-name_ bash -c '/prepare_site -h'
+```docker exec -it _msa-container-name_ bash -c '/prepare_site -h'```
 
-2. show sites configuration
+**show sites configuration**
 
-docker exec -it _msa-container-name_ bash -c '/prepare_site --show'
+```docker exec -it _msa-container-name_ bash -c '/prepare_site --show'```
 
-example output:
+Example output:
 
 ```
 [
@@ -37,7 +37,7 @@ Options are:
 * crypto_key – secret key for encrypting sessions
 
 
-3. create/update site
+**create/update site**
 
 ```
 docker exec -it msa-container-name bash -c '/prepare_site \
