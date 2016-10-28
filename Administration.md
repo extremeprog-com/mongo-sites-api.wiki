@@ -1,5 +1,7 @@
 ## prepare_site
 
+Prepare basic settings for your site like site name, domain names, free_register option, etc.
+
 For docker-based deployments:
 
 **help**
