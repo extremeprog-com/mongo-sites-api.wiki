@@ -48,3 +48,8 @@ docker exec -it msa-container-name bash -c '/prepare_site \
      --domain-name=admin.site1.com \
      --free-register=true'
 ```
+
+## add_admin_user
+When you want to add the first admin user to your system you can just use add_admin_user.js script. It will guide you for each step.
+
+``` node msa-config-layer/add_admin_user.js```
