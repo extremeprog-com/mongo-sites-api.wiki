@@ -1,4 +1,4 @@
-## Installation
+## Installation via Docker container
 Take for now the following: your project name is Finger.
 
 ### Prepare server
@@ -22,6 +22,8 @@ Sign up at the admin panel with the default admin email, that you've specified e
 ```html
 <script src='http://hostname:8080/mongoSitesApi.js?site=finger'></script>
 ```
+
+## Installation via git repo
 
 ## Further steps
 Now MSA is up and running. So you can start adding objects and use other features of it. Refer to [API documentation](https://github.com/extremeprog-com/mongo-sites-api/wiki/API-Documentation).
