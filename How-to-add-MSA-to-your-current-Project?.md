@@ -1,6 +1,6 @@
 Take for now the following: your project name is Finger.
 
-## a. You have a server and you will use a Docker container
+## a. I have a server and I will use a Docker container
 On this server you need to have already installed docker service.
 
 ### Prepare server
@@ -27,12 +27,31 @@ $ docker run -d -it --restart=always --name=msa \
 ```
 
 ### Set up site and admin user
-Run ```prepare_site``` script that will set up db collections for your site, default admin user and domain name of your project.
-```bash
-$ prepare_site --site-name=finger --domain-name=finger.com --default-admin=my.email@gmail.com
+
+To simply set up a new site run ```./msa init``` and answer all required questions. As a result you will get a record in the _mongo-sites_ database with your site in _sites collection:
+
+```
+[
+   {
+      _id: 'site-name-1',
+      free_register: true,
+      names: [ 'site1.com', 'www.site1.com' ,'app.site1.com', 'admin.site1.com'],
+      hash_key: 'e89jrwr90w...',
+      crypto_key: '7qy3hw9i30...',
+   }
+]
 ```
 
-Sign up at the admin panel with the default admin email, that you've specified earlier. This is done in order to control the admin access to the site. So the first user registered at the system will be an admin. And others - not.
+And if you specified the admin user, the record in the database in site-{site-name}-users collection:
+```
+[
+    {
+        _id: "admin@site.com",
+        _originated: 1239345973,
+        passwordHash: 'dj4dfsdf...'
+    }
+]
+```
 
 ### Add msa javascript interface to your site page
 
@@ -40,7 +59,7 @@ Sign up at the admin panel with the default admin email, that you've specified e
 <script src='http://hostname:8080/mongoSitesApi.js?site=finger'></script>
 ```
 
-## b. You will install msa locally using git repo
+## b. I will install msa locally using git repo
 Just run
 
 ```
@@ -48,7 +67,7 @@ $ git clone git@github.com:extremeprog-com/mongo-sites-api.git
 $ npm update
 ```
 
-## d. You don't have a server. Just make it work!
+## d. I don't have a server. Just make it work!
 Proceed to our web-site, register and use msa in three clicks.
 
 
