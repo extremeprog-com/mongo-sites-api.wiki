@@ -1,5 +1,5 @@
 ## a. I have a server and I will use a Docker container
-On this server you need to have already installed docker service.
+There should be already installed docker service on your server.
 
 ### Prepare server
 
