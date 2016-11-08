@@ -71,6 +71,12 @@ Start the database instance. Make sure you have already installed mongodb on you
 $ npm run startdb
 ```
 
+Run server
+
+```
+$ PORT=8080 node msa-http-layer/server.js
+```
+
 ## d. I don't have a server. Just make it work!
 Proceed to our web-site https://msa.extremeprog.com, register and use msa in three clicks.
 
