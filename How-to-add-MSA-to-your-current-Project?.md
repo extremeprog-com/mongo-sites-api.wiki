@@ -1,5 +1,3 @@
-Take for now the following: your project name is Finger.
-
 ## a. I have a server and I will use a Docker container
 On this server you need to have already installed docker service.
 
@@ -56,7 +54,7 @@ And if you specified the admin user, the record in the database in site-{site-na
 ### Add msa javascript interface to your site page
 
 ```html
-<script src='http://hostname:8080/mongoSitesApi.js?site=finger'></script>
+<script src='http://hostname:8080/mongoSitesApi.js?site=name'></script>
 ```
 
 ## b. I will install msa locally using git repo
@@ -67,8 +65,14 @@ $ git clone git@github.com:extremeprog-com/mongo-sites-api.git
 $ npm update
 ```
 
+Start the database instance. Make sure you have already installed mongodb on your working machine.
+
+```
+$ npm run startdb
+```
+
 ## d. I don't have a server. Just make it work!
-Proceed to our web-site, register and use msa in three clicks.
+Proceed to our web-site https://msa.extremeprog.com, register and use msa in three clicks.
 
 
 ## Further steps
