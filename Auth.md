@@ -75,6 +75,18 @@ mongoSitesApi
     })
 ```
 
+**mongoSitesApi.auth_change_password(params)**
+***
+Updates a password of a user. **params** is an object with _new_password_ and _old_password_ keys. Returns Promise object.
+
+```javascript
+mongoSitesApi
+    .auth_change_password({ old_password: 'ksdfhf8jsd7H', new_password: 'fhs6H*Rhh$k' })
+    .then(function(res) {
+        // your code here
+    })
+```
+
 **mongoSitesApi.auth_delete(login || [login1, login2, ...])**
 ***
 Removes a user or a group of users from the system. Accepts a login string or an array of logins. Returns Promise object.
