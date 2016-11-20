@@ -4,7 +4,7 @@ MSA Admin is an admin panel for managing data from mongodb. Why don't we use som
 MSA starts running automatically once you launch the MSA server. You just need to go by the link http://{site-name}.yourdomain.com.
 
 ## How to use it?
-To login to the panel you need to have the user with admin rights. If you don't already have just use the add_admin_user script (documentation is <https://github.com/extremeprog-com/mongo-sites-api/wiki/Administration#add_admin_user|here>).
+To login to the panel you need to have the user with admin rights. If you don't already have just use the add_admin_user script (documentation is [here](https://github.com/extremeprog-com/mongo-sites-api/wiki/Administration#add_admin_user)).
 
 ## Customization with plugins
 Plugin is just an object with the _type Plugin. With plugins you can customize the appearance of the admin and set custom permissions per each type of user to allow or suppress an access to the particular data types.
