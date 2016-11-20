@@ -13,6 +13,7 @@
 "Data Types":https://github.com/extremeprog-com/mongo-sites-api/wiki/Data-Types
 "Quick Start Guide":https://github.com/extremeprog-com/mongo-sites-api/wiki/Quick-Start-Guide
 "Testing":https://github.com/extremeprog-com/mongo-sites-api/wiki/Testing
+"MSA Admin Panel":https://github.com/extremeprog-com/mongo-sites-api/wiki/MSA-Admin
 
 **FAQ**
 "How to add MSA to your current Project?":https://github.com/extremeprog-com/mongo-sites-api/wiki/How-to-add-MSA-to-your-current-Project%3F
