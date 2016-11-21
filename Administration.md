@@ -6,11 +6,11 @@ For docker-based deployments:
 
 **help**
 
-```docker exec -it {msa-container-name} bash -c '/prepare_site -h'```
+```docker exec -it {msa-container-name} bash -c './prepare_site -h'```
 
 **show sites configuration**
 
-```docker exec -it {msa-container-name} bash -c '/prepare_site --show'```
+```docker exec -it {msa-container-name} bash -c './prepare_site --show'```
 
 Example output:
 
@@ -42,7 +42,7 @@ Options are:
 **create/update site**
 
 ```
-docker exec -it msa-container-name bash -c '/prepare_site \
+docker exec -it msa-container-name bash -c './prepare_site \
      --site-name=site-name-1 \
      --domain-name=site1.com \
      --domain-name=www.site1.com \
